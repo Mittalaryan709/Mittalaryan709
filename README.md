@@ -1,15 +1,33 @@
 # 👋 Hi, I'm Aryan Mittal
 
-### 💻 Software Developer | AI & Full-Stack Developer | MCA Student
+### Software Developer | Full-Stack Developer | AI & Automation Enthusiast | MCA @ ABES
 
-I’m a Computer Science professional passionate about building **AI-powered applications, full-stack systems, automation tools, and real-world software solutions**.
+I am a Computer Science graduate and MCA student passionate about building practical software solutions, AI-powered applications, and scalable full-stack systems.
 
-* 🎓 MCA @ ABES Engineering College
-* 🏆 HackIndia 2026 — **Runner Up | Top 16**
-* 🤖 Interested in **AI, Full-Stack Development, Cloud & Software Engineering**
-* 🔭 Building AI-powered and real-world problem-solving applications
-* 🌱 Currently improving **Java, Python, React, DSA & Cloud Technologies**
-* 📍 India
+I enjoy working across frontend, backend, databases, AI integration, and cloud technologies to transform real-world problems into useful applications.
+
+- 🎓 MCA Student — ABES Engineering College (2025–2027)
+- 🏅 B.Sc. Computer Science — College Topper
+- 💼 HCLTech–NASSCOM — Full Stack Development (Python) Intern
+- 🏆 HackIndia 2026 — Runner-Up | Top 16
+- 🥉 Code Wars 2.0 — 3rd Position
+- 🏆 E-Cell IIT Bombay — Gold Badge Campus Ambassador
+- 🚀 EVOCS Escape Velocity 2.0 — Team Lead, Shyronix_Tech
+- 📍 India
+
+---
+
+## 💼 Professional Experience
+
+### HCLTech – NASSCOM | Full Stack Development Intern
+
+**2026 | Python | 50+ Hours Training-cum-Internship**
+
+- Completed practical training in Full Stack Development using Python.
+- Developed ContractCommand, a defence contract and procurement management platform.
+- Worked with Django, React.js, REST APIs, database integration, and application architecture.
+- Implemented backend functionality, authentication workflows, and frontend-backend integration.
+- Gained practical exposure to collaborative software development and debugging.
 
 ---
 
@@ -17,256 +35,238 @@ I’m a Computer Science professional passionate about building **AI-powered app
 
 ### 🤖 AURA — Intelligent Voice Assistant
 
-AI-powered desktop voice assistant built using **Java + Python** for voice-controlled computer interaction and automation.
+An AI-powered desktop voice assistant developed using Java and Python for intelligent voice interaction and desktop automation.
 
-**Key Features**
-
-* 🎙️ Hindi, English & Hinglish voice interaction
-* 🗣️ Speech recognition and text-to-speech
-* ⚡ Voice-based desktop automation
-* 🌐 Browser and application automation
-* 🧠 LLM-powered conversational interaction
-* 💾 SQLite-based local data management
+**Features**
+- Hindi, English and Hinglish voice interaction.
+- Speech recognition and text-to-speech.
+- Desktop and browser automation.
+- LLM-powered conversational interaction.
+- Local data management using SQLite.
 
 **Tech:** `Java` `Python` `Vosk` `PyAudio` `SpeechRecognition` `Edge TTS` `Ollama` `Llama 3.2` `SQLite`
 
-🔗 **[View Source Code](https://github.com/Mittalaryan709/AURA-Intelligent-Voice-Assistant)**
+🔗 [Source Code](https://github.com/Mittalaryan709/AURA-Intelligent-Voice-Assistant)
 
----
+### 🛡️ ContractCommand — Defence Contract & Procurement Management
+
+A full-stack platform designed to manage defence contracts, procurement operations, vendors, and financial workflows.
+
+**Features**
+- Contract and procurement management.
+- Vendor management.
+- User authentication and role-based access.
+- Financial management workflows.
+- REST API integration.
+- Interactive React frontend.
+
+**Tech:** `Python` `Django` `React.js` `Vite` `REST APIs` `SQLite`
+
+🔗 [GitHub Repository](https://github.com/Mittalaryan709/contract-command)  
+🚀 [Live Application](https://contract-command-defence.vercel.app/)
+
+### 🧠 VINXA LIVE — AI Meeting Assistant
+
+An AI-powered meeting assistant developed during EVOCS Escape Velocity 2.0 with Team Shyronix_Tech.
+
+**My Contributions**
+- Team leadership and technical coordination.
+- Core platform architecture.
+- Authentication and authorization.
+- Database schema and migrations.
+- REST API architecture and integration.
+- WebSocket transcript gateway.
+- Security, debugging and testing.
+
+**Tech:** `TypeScript` `SQLite` `REST APIs` `WebSockets` `JWT` `RBAC`
+
+🔗 [Team Project Repository](https://github.com/CheenuSagar/Shyronix_tech)
 
 ### 🏥 MedicalGuide AI
 
-AI-powered healthcare assistance platform designed to simplify prescription understanding, medicine-related assistance, and healthcare-service discovery.
+An AI-powered healthcare assistance platform designed to simplify prescription understanding and healthcare information discovery.
 
-**Key Features**
-
-* 📄 Prescription image processing
-* 🔍 OCR-based medicine extraction
-* 💊 Medicine-related assistance
-* 🏪 Medical-store discovery
-* 🚑 Hospital & ambulance availability
-* 🖼️ OpenCV image preprocessing pipeline
+**Features**
+- Prescription image processing.
+- OCR-based medicine extraction.
+- Medicine-related assistance.
+- Medical-store discovery.
+- Hospital and ambulance information.
+- OpenCV image preprocessing.
 
 **Tech:** `Python` `OpenCV` `OCR` `Flask` `SQLite` `AI`
 
-🔗 **[View Source Code](https://github.com/mittalaryan709/Mediacal_guide)**
+🔗 [Source Code](https://github.com/Mittalaryan709/Mediacal_guide)
 
-> ⚠️ Educational project only — not a substitute for professional medical advice.
-
----
+*Educational project only; not a substitute for professional medical advice.*
 
 ### 🗺️ Path Finder Visualizer
 
-Interactive web application for visualizing pathfinding algorithms and understanding how different algorithms navigate through obstacles.
+Interactive web application for visualizing pathfinding algorithms and understanding navigation through obstacles.
 
-**Key Features**
+**Features**
+- Interactive grid and obstacle creation.
+- Start and destination selection.
+- Pathfinding visualization.
+- Step-by-step execution.
+- Visualization speed control.
 
-* 🧱 Interactive obstacle creation
-* 🟢 Start & destination node selection
-* 🔎 Pathfinding algorithm visualization
-* ⚡ Step-by-step execution
-* 🎚️ Visualization speed control
-* 📱 Responsive interface
+**Tech:** `JavaScript` `React.js` `HTML` `CSS`
 
-**Tech:** `React.js` `JavaScript` `HTML` `CSS`
-
-🔗 **[View Source Code](https://github.com/mittalaryan709/Path_Finder_Visualizer)**
-🚀 **[Live Demo](https://pathflow.netlify.app/)**
-
----
+🔗 [Source Code](https://github.com/Mittalaryan709/Path_Finder_Visualizer)  
+🚀 [Live Demo](https://pathflow.netlify.app/)
 
 ### 🌦️ Smart Travel & Weather
 
-AI-powered travel planning application combining travel recommendations with real-time weather information.
+AI-powered travel planning application combining intelligent recommendations with weather information.
 
-**Key Features**
-
-* ✈️ Intelligent travel planning
-* 🌤️ Weather-based recommendations
-* 🤖 AI-assisted travel planning
-* 📍 Location-based information
-* 🖥️ Interactive Streamlit interface
-* 🌐 Weather API integration
+**Features**
+- AI-assisted travel planning.
+- Weather-based recommendations.
+- Location-based information.
+- Interactive Streamlit interface.
+- Weather API integration.
 
 **Tech:** `Python` `CrewAI` `LangChain` `Groq` `Streamlit` `REST APIs`
 
-🔗 **[View Source Code](https://github.com/mittalaryan709/Smart-Travel-and-Weather)**
-
----
+🔗 [Source Code](https://github.com/Mittalaryan709/Smart-Travel-and-Weather)
 
 ### 👨‍💻 Smart Attendance Management System
 
-Web-based attendance management system designed to automate attendance tracking using **Python, Flask, database management, and computer vision**.
+A web-based attendance management platform using face recognition and computer vision.
 
-**Key Features**
+**Features**
+- Student and faculty management.
+- Face recognition.
+- Automated attendance recording.
+- Attendance history and reports.
+- Database management.
 
-* 👨‍🎓 Student management
-* 📷 Face recognition support
-* 📝 Automated attendance recording
-* 💾 Database management
-* 📊 Attendance tracking
-* 📋 Attendance history and reports
+**Tech:** `Python` `Flask` `JavaScript` `MySQL` `OpenCV`
 
-**Tech:** `Python` `Flask` `JavaScript` `SQLite` `OpenCV` `Computer Vision`
-
-🔗 **[View Source Code](https://github.com/mittalaryan709/Smart_Attandance_Management_System)**
-🚀 **[Live Demo](https://smart-attandance-management-system.onrender.com/)**
-
----
+🔗 [Source Code](https://github.com/Mittalaryan709/Smart_Attandance_Management_System)  
+🚀 [Live Demo](https://smart-attandance-management-system.onrender.com/)
 
 ### 🛒 The Brainy Basket
 
-Full-stack e-commerce application designed around a modern online shopping experience.
+A full-stack e-commerce application providing an online shopping experience.
 
-**Key Features**
-
-* 🛍️ Product browsing
-* 🛒 Shopping workflow
-* 👤 User interaction
-* 📦 E-commerce functionality
-* 💻 Responsive web interface
+**Features**
+- Product browsing.
+- Shopping workflow.
+- User interaction.
+- Responsive interface.
 
 **Tech:** `React.js` `Node.js` `Express.js` `JavaScript`
 
-🔗 **[View Source Code](https://github.com/mittalaryan709/The-Brainy-Basket)**
+🔗 [Source Code](https://github.com/Mittalaryan709/The-Brainy-Basket)
 
 ---
 
 ## 🧠 Technical Skills
 
-### 💻 Programming Languages
+**Programming Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge\&logo=c\&logoColor=black)
+`Java 21` `Python` `C++` `JavaScript` `SQL`
 
-### 🎨 Frontend
+**Frontend Development**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
+`React.js` `HTML5` `CSS3` `Bootstrap` `Tailwind CSS`
 
-### ⚙️ Backend & Database
+**Backend Development**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge\&logo=flask\&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
+`Spring Boot` `Django` `Flask` `Node.js` `Express.js` `REST APIs`
 
-### 🤖 AI / Computer Vision
+**Databases**
 
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)
-![Python AI](https://img.shields.io/badge/AI%20%2F%20ML-Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+`MySQL` `SQLite` `Database Management`
 
-`CrewAI` `LangChain` `Groq` `Ollama` `Llama 3.2` `Vosk` `OCR` `Computer Vision`
+**Artificial Intelligence & Automation**
 
-### ☁️ Cloud & Tools
+`Generative AI` `Ollama` `Llama 3.2` `CrewAI` `LangChain` `OpenCV` `OCR` `Vosk` `RAG`
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge\&logo=microsoftazure\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
+**Cloud & Development Tools**
+
+`AWS` `Azure` `Linux` `Git` `GitHub` `Docker` `VS Code` `PyCharm`
+
+**Computer Science Fundamentals**
+
+`Data Structures & Algorithms` `OOP` `DBMS` `Operating Systems` `Computer Networks` `Software Engineering`
 
 ---
 
-## 🏆 Achievements
+## 🏆 Achievements & Leadership
 
-🏅 **HackIndia 2026 — Runner Up | Top 16**
-Team: `Code_Trinetra`
-
-🥉 **Code Wars 2.0 — 3rd Position**
-
-🎓 **College Topper — B.Sc. Computer Science**
-
-🏆 **E-Cell IIT Bombay — Gold Badge Campus Ambassador**
-
----
-
-## 📚 Certifications & Learning
-
-* 🤖 **Agentic AI — AICTE / ATAL FDP**
-* ☕ **Full Stack Java Developer**
-* 🐍 **Python — Cisco**
-* 🔐 **CyberOps Associate — Cisco**
-* 💻 **CyberOps & Professional Edge — NIIT Foundation**
+| Achievement | Recognition |
+|---|---|
+| HackIndia 2026 | 🏆 Runner-Up — Top 16 |
+| Code Wars 2.0 | 🥉 3rd Position |
+| B.Sc. Computer Science | 🏅 College Topper |
+| E-Cell IIT Bombay | 🏆 Gold Badge Campus Ambassador |
+| EVOCS Escape Velocity 2.0 | 🚀 Team Lead — Shyronix_Tech |
+| Smart India Hackathon 2026 | Team Leader — Team_Beltrex |
 
 ---
 
-## 💡 What I Like Building
+## 📜 Certifications & Professional Learning
 
-```text
-AI Applications          ████████████████████
-Full-Stack Development   ██████████████████
-Java Development         █████████████████
-Python Development       ███████████████████
-Computer Vision          ███████████████
-Cloud & DevOps           █████████████
-```
-
-I enjoy transforming real-world problems into **practical software solutions** using AI, automation, and modern development technologies.
+- Agentic AI Certified Foundations Associate
+- AICTE–ATAL Faculty Development Programme — Agentic AI
+- NASSCOM — Employability Skills / EDA Certification
+- Full Stack Java Development
+- Cisco Python Certification
+- Cisco CyberOps Associate
+- NIIT Foundation — CyberOps & Professional Edge
 
 ---
 
-## 📊 GitHub Activity
+## 🎯 Current Learning Focus
+
+- Advanced Java and Spring Boot.
+- Python backend development.
+- Data Structures and Algorithms.
+- React.js and modern frontend development.
+- Generative AI and Agentic AI.
+- AWS Cloud and DevOps.
+- Scalable software architecture.
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mittalaryan709&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mittalaryan709&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Mittalaryan709&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mittalaryan709&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=mittalaryan709&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=Mittalaryan709&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
 
-## 🌐 Connect With Me
+## 🌐 Let's Connect
 
-<p align="center">
-  <a href="mailto:aryan.mittal885@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="tel:+918859022668">
-    <img src="https://img.shields.io/badge/Phone-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-  </a>
-  <a href="https://linkedin.com/in/mittalaryan709">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/mittalaryan709">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-### 📬 Contact
-
-📧 **Email:** [aryan.mittal885@gmail.com](mailto:aryan.mittal885@gmail.com)
-📞 **Phone:** +91 88590 22668
-💼 **LinkedIn:** [linkedin.com/in/mittalaryan709](https://linkedin.com/in/mittalaryan709)
-🌐 **Portfolio:** [View My Portfolio](https://boisterous-lamington-e23914.netlify.app/)
-💻 **GitHub:** [github.com/mittalaryan709](https://github.com/mittalaryan709)
+- 📧 Email: [aryan.mittal885@gmail.com](mailto:aryan.mittal885@gmail.com)
+- 💼 LinkedIn: [Aryan Mittal](https://linkedin.com/in/mittalaryan709)
+- 💻 GitHub: [Mittalaryan709](https://github.com/Mittalaryan709)
+- 🌐 Portfolio: [Visit My Portfolio](https://boisterous-lamington-e23914.netlify.app/)
+- 📞 Phone: +91 88590 22668
 
 ---
 
-## 🤝 Open To Opportunities
+## 🤝 Open to Opportunities
 
-I'm open to opportunities related to:
+I am open to internships, fresher opportunities, and collaborative projects in:
 
-`Software Development` • `Java Development` • `Full-Stack Development` • `AI/ML` • `Cloud Engineering`
+`Software Development` · `Java Development` · `Python Development` · `Full-Stack Development` · `AI/ML` · `Cloud Engineering`
 
-Feel free to reach out for **job opportunities, internships, collaborations, or interesting projects**.
-
----
+I look forward to contributing to engineering teams, learning from experienced developers, and building software that solves meaningful problems.
 
 <p align="center">
-  <b>💻 Build. Learn. Solve. Repeat.</b>
-</p>
 
-<p align="center">
-  ⭐ Feel free to explore my repositories and connect with me!
+**💻 Build. Learn. Innovate. Deliver.**
+
+⭐ Thanks for visiting my profile!
+
 </p>
